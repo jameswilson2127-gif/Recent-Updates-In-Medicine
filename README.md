@@ -2,10 +2,20 @@
 
 A phone-friendly study app covering the major medicine guideline changes from 2016 to 2026, organised by organ system and written in plain language.
 
-## Systems
-- **Cardiology:** 32 updates and 12 topic guides
-- **Pulmonology:** 24 updates and 9 topic guides
-- Nephrology, Endocrinology, GI, Hemato-oncology, Neurology, ID, Rheumatology and Critical care are coming next
+## Systems (all 10 complete)
+| System | Updates | Topic guides |
+|---|---|---|
+| Cardiology | 32 | 12 |
+| Pulmonology | 24 | 9 |
+| Nephrology | 17 | 5 |
+| Endocrinology | 17 | 6 |
+| GI & Hepatology | 17 | 7 |
+| Hemato-oncology | 23 | 6 |
+| Neurology | 19 | 8 |
+| Infectious Diseases | 16 | 5 |
+| Rheumatology | 15 | 5 |
+| Critical care | 11 | 3 |
+| **Total** | **191** | **66** |
 
 ## Features
 - **Browse:** Before → Now cards with why it changed, what to do on rounds, the exam angle, key trials and a source link
